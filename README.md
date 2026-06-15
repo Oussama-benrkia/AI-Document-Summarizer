@@ -187,6 +187,40 @@ Accepts `multipart/form-data` with a single field `file` (`.pdf` or `.txt`).
 
 ---
 
+## Docker Deployment
+
+### 1. Add your API key to `.env`
+
+```
+GOOGLE_API_KEY=your_key_here
+```
+
+### 2. Build and start
+
+```bash
+docker compose up --build
+```
+
+### 3. Open your browser
+
+```
+http://localhost:8000
+```
+
+### Run in background
+
+```bash
+docker compose up --build -d
+```
+
+### Stop
+
+```bash
+docker compose down
+```
+
+---
+
 ## Screenshots
 
 ### Upload Page

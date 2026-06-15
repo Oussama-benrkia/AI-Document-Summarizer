@@ -1,0 +1,53 @@
+# ── Secrets — NEVER include in the build context ─────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python virtual environment ────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Python cache ─────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+*$py.class
+.mypy_cache/
+.pytest_cache/
+
+# ── Uploads (runtime data, not source) ───────────────────────────
+uploads/
+
+# ── Version control ───────────────────────────────────────────────
+.git/
+.gitignore
+.github/
+
+# ── Documentation & media ─────────────────────────────────────────
+README.md
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# ── IDE / editor ──────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Logs ─────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Test artefacts ────────────────────────────────────────────────
+htmlcov/
+.coverage
+dist/
+build/
+*.egg-info/
